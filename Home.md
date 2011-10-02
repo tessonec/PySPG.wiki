@@ -1,1 +1,8 @@
-Welcome to the PySPG wiki!
+## What is PySPG?
+
+* It is a (python) library that allows you to execute programs where a large amount of parameters vary systematically while all the data is stored in an consistent way
+* It will automatically output your data and generate the plots for the results and eventually analyse the data.
+* And all of this, without having to write too much code for it.
+
+## Status
+As of 02.10.2011, the latest released version is 3.2.0. This is a complete rewrite form the latest stable release (1.9.9 in 2005) and the latest commit in _SF_ svn 2.9 in svn repository.
