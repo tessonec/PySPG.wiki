@@ -11,7 +11,7 @@ A line with a leading period, **.**, a variable name, and a (blank separated) se
 `.D 0.5 3.5 7.2 10.2`
 
 ## Operational Iterator
-It consists of a binary operator (**+**,**-**,*,/), the first value, the last value and the step. For example, if you want to iterate over the variable named _alpha_, and make it adopt the values [0,1,2,3,4,5,6,7,8,9,10], you should write
+It consists of a binary operator (**+**,**-**,*****,**/**), the first value, the last value and the step. For example, if you want to iterate over the variable named _alpha_, and make it adopt the values [0,1,2,3,4,5,6,7,8,9,10], you should write
 
 `+alpha 0 10 1`
 
