@@ -19,4 +19,7 @@ If you want a geometric sequence, for _alpha_ adopting [0.25, 0.5, 1, 2, 4, 8, 1
 
 `*alpha 0.25 64 2`
 
-Similar things apply for - and /. Note that, in general, if **@** is the operator, the iterator applies iterator_value = iterator_value  **@** step.
+Similar things apply for - and /. Note that, in general, if **@** is the operator, the iterator applies 
+
+`iterator_value = iterator_value  **@** step`
+
