@@ -1,4 +1,4 @@
-Well, this is an easy question. In principle the only requisite refers to its input. In order to PySPG be useful for you, first of all, you must make small changes in the way your program reads its parameters (or may be your program already has this input file!!!). PySPG writes a file (which is the input file for your simulation code). This file has the following (trivial) structure:
+In order to PySPG be useful for you, first of all, you must make small changes in the way your program reads its parameters (or may be your program already has this input file!!!). PySPG writes a file (which is the input file for your simulation code). This file has the following (trivial) structure:
 
 `var1    value1
 var2    value2`
