@@ -1,0 +1,1 @@
+In a **parameters.dat** file, each line corresponds to one [iterator](Iterator) 
