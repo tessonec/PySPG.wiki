@@ -20,5 +20,10 @@ export  PATH PYTHONPATH
 
 5. run `make install` from within the `spg` directory (one below PySPG)
 
+5. For the sake of simplicity you should create a `default` queue in the central database. To do so, execute in the command line
+
+`spg-queue.py add default`
+
+
 
 
