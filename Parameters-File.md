@@ -1,5 +1,7 @@
 In a **parameters.dat** file, each line corresponds to one [iterator](Iterator). In principle, iterators van be of three different types:
 
+# Iterator types
+
 ## Constant Iterator
 A line with a leading colon, **:**, a variable name, and its fixed value. An example for the variable _D_ having a value of 2.5 is
 
@@ -22,4 +24,30 @@ If you want a geometric sequence, for _alpha_ adopting [0.25, 0.5, 1, 2, 4, 8, 1
 Similar things apply for - and /. Note that, in general, if **@** is the operator, the iterator applies 
 
 `iterator_value = iterator_value  **@** step`
+
+# Variable substitution
+
+When an iterator is a constant one, there are some replacements that are possible. **[VAR_NAME]** (square brackets around a recognised variable) will be replaced by the current variable value, whereas  **{VAR_NAME}** (curly brackets surrounding a recognised variable name) will be replaced by the variable name and its value. For example, the two lines
+
+`
+.n_agents 100
+:n_sites [n_agents]
+:output_file {n_agents}.dat`
+
+will be replaced into
+
+`
+:n_sites 100
+:output_file n_agents-100.dat`
+
+Moreover, mathematical expressions can be used:
+`
+:n_sites [n_agents]/10+2
+`
+
+will get replaced by
+`
+:n_sites 12
+`
+
 
