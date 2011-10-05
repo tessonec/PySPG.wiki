@@ -6,7 +6,7 @@
 
 ## Pages
 
-* [Installation instructions](Installation instructions)
+* [Installation instructions](Installation-instructions)
 * [Parameters file](Parameters File)
 * [Input file](Input File)
 
