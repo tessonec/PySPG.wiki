@@ -1,4 +1,4 @@
-In a **parameters.dat** file, each line corresponds to one [iterator](Iterator). In principle, iterators van be of three different types:
+In a **parameters.dat** file, each line corresponds to one [iterator](Iterator). In principle, iterators can be of three different types:
 
 # Iterator types
 
