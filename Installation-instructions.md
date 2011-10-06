@@ -14,8 +14,8 @@
 `PATH=~/opt/bin:$PATH
 PYTHONPATH=$PYTHONPATH:~/opt/lib/
 
-export  PATH PYTHONPATH 
-`
+export  PATH PYTHONPATH `
+
 4. restart your shell
 
 5. run `make install` from within the `spg` directory (one below PySPG)
