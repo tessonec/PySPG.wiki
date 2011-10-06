@@ -12,7 +12,9 @@
 3. Edit your `.bashrc` (or the one belonging to your shell environment) and add the following two lines (or any equivalent)
 
 `PATH=~/opt/bin:$PATH`
+
 `PYTHONPATH=$PYTHONPATH:~/opt/lib/`
+
 `export  PATH PYTHONPATH `
 
 4. restart your shell
