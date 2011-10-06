@@ -5,7 +5,7 @@
 ### Installation instructions
 1. Clone the PySPG repository into your home
 
-`git clone git@github.com:tessonec/PySPG.git`
+`git clone git://github.com/tessonec/PySPG.git`
 
 2. copy the contents of the "skeleton" directory into your home (i.e. a directory named "opt" should appear in your home)
 
