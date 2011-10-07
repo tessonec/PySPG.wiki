@@ -39,22 +39,21 @@ Similar things apply for - and /. Note that, in general, if **@** is the operato
 When an iterator is a constant one, there are some replacements that are possible. **[VAR_NAME]** (square brackets around a recognised variable) will be replaced by the current variable value, whereas  **{VAR_NAME}** (curly brackets surrounding a recognised variable name) will be replaced by the variable name and its value. For example, the two lines
 
 `.n_agents 100`
+
 `:n_sites [n_agents]`
+
 `:output_file {n_agents}.dat`
 
 will be replaced into
 
 `:n_sites 100` 
+
 `:output_file n_agents-100.dat`
 
 Moreover, mathematical expressions can be used:
-`
-:n_sites [n_agents]/10+2
-`
+`:n_sites [n_agents]/10+2`
 
 will get replaced by
-`
-:n_sites 12
-`
+`:n_sites 12`
 
 
