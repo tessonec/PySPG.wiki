@@ -1,6 +1,15 @@
-In a **parameters.dat** file, each line corresponds to one [iterator](Iterator). In principle, iterators can be of three different types:
+# Parameters.dat header
+
+Each parameters.dat has to have a leading line containing the name of the executable file you intend to run:
+
+`@executable <NAME_OF_THE EXECUTABLE>`
+
+Remember that a `parameters.dat` file must be self-contained. So, first the executable name allows PySPG to determine whether the parameters/iterators passed later belong (or not) to the lexicon understood by the executable. 
+
 
 # Iterator types
+In a **parameters.dat** file, each following line corresponds to one [iterator](Iterator). In principle, iterators can be of three different types:
+
 
 ## Constant Iterator
 A line with a leading colon, **:**, a variable name, and its fixed value. An example for the variable _D_ having a value of 2.5 is
