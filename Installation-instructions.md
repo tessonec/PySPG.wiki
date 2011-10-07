@@ -3,6 +3,8 @@
 `python`, `python-numpy`, `python-sqlite3`, `git-core`
 
 ### Installation instructions
+Depending on your desired involvement in the project you can either clone PySPG directly (read-only access) or fork it into your github repository and then clone the latter, if you want to make code contributions. Here we assume that you need read-only access, i.e. simply use PySPG.
+
 1. Clone the PySPG repository into your home
 
 `git clone git://github.com/tessonec/PySPG.git`
