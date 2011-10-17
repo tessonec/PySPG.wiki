@@ -7,6 +7,9 @@
 ## Pages
 
 * [Installation instructions](wiki/Installation-instructions)
+
+* [Tutorial: how to run a python script](wiki/Tutorial-Python-Script)
+
 * [Parameters file](wiki/Parameters-File)
 * [Input file](wiki/Input-File)
 
