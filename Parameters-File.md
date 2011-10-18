@@ -2,7 +2,7 @@
 
 Each parameters.dat has to have a leading line containing the name of the executable file you intend to run:
 
-`@executable <NAME_OF_THE EXECUTABLE>`
+`@execute <NAME_OF_THE EXECUTABLE>`
 
 Remember that a `parameters.dat` file must be self-contained. So, first the executable name allows PySPG to determine whether the parameters/iterators passed later belong (or not) to the lexicon understood by the executable. 
 
