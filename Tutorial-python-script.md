@@ -6,3 +6,4 @@ Install PySPG onto your machine as described HERE. Also, within your home direct
 1. Write your simulation as python code, compatible with PySPG, as explained HERE. Put it in some project folder (here: the example folder `random-walk-py`).
 2. In the same folder, create files [`base.ct`](wiki/base.ct), [`conf.stdout`](wiki/conf.stdout) and [`MAKEFILE`](wiki/MAKEFILE). Refer to the wiki pages of the files for explanation.
 3. From within the project folder, run `make install`. This will copy the specifications into the right folders in your `~/opt` dir.
+4. Go to the `~/run` folder. In here, create your specification for the parameter study, by creating file [`parameters.dat`](wiki/parameters.dat). Refer to the wiki page for explanation.
