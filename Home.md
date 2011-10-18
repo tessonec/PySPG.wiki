@@ -1,7 +1,7 @@
 ## What is PySPG?
 
-* It is a (python) library that allows you to execute programs where a large amount of parameters vary systematically while all the data is stored in an consistent way
-* It will automatically output your data and generate the plots for the results and eventually analyse the data.
+* It is a (python) library that allows you to execute programs where a large amount of parameters vary systematically (a so called "parameter study") while all the data is stored in an consistent way
+* It will automatically output your data in a sqlite database file and generate the plots for the results and eventually analyse the data.
 * And all of this, without having to write too much code for it.
 
 ## Pages
