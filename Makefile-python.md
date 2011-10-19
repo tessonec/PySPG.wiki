@@ -23,7 +23,9 @@ To examine the structure of the `MAKEFILE`, we look at the sample file for the `
 `SCRIPT_NAME=random-walk`
 
 `install:`
+
 `	# scripts`
+
 `	install cts-${SCRIPT_NAME}.py ${BINDIR}/`
 
 `	install -m 0644 base.ct ${CONFDIR}/${SCRIPT_NAME}.ct`
