@@ -15,7 +15,7 @@ Install PySPG onto your machine as described HERE. Also, within your home direct
 ## Specifying and running the parameter study
 After your script has been "installed" for PySPG, you have to define you parameter study (the parameter space) and run PySPG.
 
-1. Go to the `~/run` folder. In here, create your specification for the parameter study, by creating file [`parameters.dat`](parameters.dat). Refer to the wiki page for explanation.
+1. Go to the `~/run` folder or a sub-folder of it. In here, create your specification for the parameter study, by creating file [`parameters.dat`](parameters.dat). Refer to the wiki page for explanation.
 
 2. From within the same directory, run `spg-db.py init parameter.dat`. This will create a sqlite database file `results.sqlite` within the `~/run` directory, containing the layout of the tables and the specification of all parameter combinations you want to probe.
 
