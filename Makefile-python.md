@@ -1,6 +1,6 @@
 # The MAKEFILE for python scripts
 
-In order to set up the canonical environment for your simulation, it is needed to compile/make your code and to install/copy the specification files for you simulation, i.e. your python script, `base.ct` and `conf.stdout`. This installation procedure is defined by the `MAKEFILE` and executed via calling `make` and `make install` in your project folder.
+In order to set up the canonical environment for your simulation, it is needed to compile/make your code and to install/copy the specification files for you simulation, i.e. your python script, [`base.ct`](base.ct) and [`conf.stdout`](conf.stdout). This installation procedure is defined by the `MAKEFILE` and executed via calling `make` and `make install` in your project folder.
 
 ## Structure of the `MAKEFILE` for python script
 Since python is an interpreted language, there is no need to compile (i.e to `make`) an executable. Hence the function of `MAKEFILE` is simply to install the right files at the right place. 
