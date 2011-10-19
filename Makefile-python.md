@@ -7,22 +7,22 @@ Since python is an interpreted language, there is no need to compile (i.e to `ma
 
 To examine the structure of the `MAKEFILE`, we look at the sample file for the `random-walk-py` example.
 
-# put common definitions in here
+`# put common definitions in here`
 
 
-`BASEDIR         = $(HOME)/opt
-LIBDIR          = $(BASEDIR)/lib/spg
-BINDIR          = $(BASEDIR)/bin
-CONFDIR         = $(BASEDIR)/etc/spg-conf
+`BASEDIR         = $(HOME)/opt`
+`LIBDIR          = $(BASEDIR)/lib/spg`
+`BINDIR          = $(BASEDIR)/bin`
+`CONFDIR         = $(BASEDIR)/etc/spg-conf`
 
-.PHONY: clean all install
+`.PHONY: clean all install`
 
-SCRIPT_NAME=random-walk
+`SCRIPT_NAME=random-walk`
 
-install:
-	# scripts
-	install cts-${SCRIPT_NAME}.py ${BINDIR}/
-	install -m 0644 base.ct ${CONFDIR}/${SCRIPT_NAME}.ct
-	install -m 0644 conf.stdout ${CONFDIR}/${SCRIPT_NAME}.stdout
-	install -m 0644 conf.params ${CONFDIR}/${SCRIPT_NAME}.params
-	install -m 0644 conf.in ${CONFDIR}/${SCRIPT_NAME}.in`
+`install:`
+`	# scripts`
+`	install cts-${SCRIPT_NAME}.py ${BINDIR}/`
+`	install -m 0644 base.ct ${CONFDIR}/${SCRIPT_NAME}.ct`
+`	install -m 0644 conf.stdout ${CONFDIR}/${SCRIPT_NAME}.stdout`
+`	install -m 0644 conf.params ${CONFDIR}/${SCRIPT_NAME}.params`
+`	install -m 0644 conf.in ${CONFDIR}/${SCRIPT_NAME}.in`
