@@ -8,7 +8,7 @@ Install PySPG onto your machine as described HERE. Also, within your home direct
 
 1. Write your simulation as python code, compatible with PySPG, as explained HERE. Put it in some project folder (here: the example folder `random-walk-py`).
 
-2. In the same folder, create files [`base.ct`](base.ct), [`conf.stdout`](conf.stdout) and [`MAKEFILE`](MAKEFILE_python). Refer to the wiki pages of the files for explanations.
+2. In the same folder, create files [`base.ct`](base.ct), [`conf.stdout`](conf.stdout) and [`MAKEFILE`](Makefile-python). Refer to the wiki pages of the files for explanations.
 
 3. From within the project folder, run `make install`. This will copy the specifications into the right folders in your `~/opt` dir.
 
