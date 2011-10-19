@@ -22,3 +22,8 @@ After your script has been "installed" for PySPG, you have to define you paramet
 3. Run `spg-run.py results.sqlite`. This will run your parameter study and fill the tables of `results.sqlite` with the results. 
 
 4. Voila! 
+
+## Getting results out of the database
+To get the results out of the database in a convenient way, refer to the manual of 
+
+[`spg-results`](spg-results)
