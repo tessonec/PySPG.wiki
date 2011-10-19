@@ -10,4 +10,4 @@ The file reads:
 
 `squared_displacement:help = squared displacement:texlabel = $S$`
 
-The first line defines, that the first output of `print` will have name `final_position`. There is a help string `signal position` associated with it and a textlabel `$X$`. Second line accordingly for the second print value.
+The first line defines, that the first output of `print` will have name `final_position`. There is a help string `signal position` associated with it and a textlabel `$X$` for the plot function. Second line accordingly for the second print value.
