@@ -13,7 +13,7 @@
 * [Parameters file](wiki/Parameters-File)
 * [Input file](wiki/Input-File)
 
-* [Scripts available](Scripts)
+* [Scripts available](wiki/Scripts)
 
 ## Status
 As of 02.10.2011, the latest released version is 3.2.0. This is a complete rewrite form the latest stable release (1.9.9 in 2005) and the latest commit in _SF_ svn 2.9 in svn repository.
