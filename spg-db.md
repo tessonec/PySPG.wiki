@@ -4,12 +4,12 @@ This script allows you to create/manipulate/manage the databases containing the 
 
 You can just rung the script and a command line will be prompted. 
 
-           [user@localhost] spg-db.py
-           | spg-db :::~ 
+    [user@localhost] spg-db.py
+    | spg-db :::~ 
 
 You can also give (from the operating system's command line) some commands as arguments
 
-`[user@localhost] spg-db.py init parameters.sqlite`
+    [user@localhost] spg-db.py init parameters.sqlite`
 
 
 
