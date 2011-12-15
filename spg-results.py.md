@@ -1,4 +1,4 @@
-# spg-results
+# spg-results.py
 
 `spg-results` is a terminal interface to extract data from `results.sqlite` tables as text-files. If run alone, a command line is prompted.
 
