@@ -1,4 +1,4 @@
-# Script spg-db.py
+# spg-db.py
 
 This script allows you to create/manipulate/manage the databases containing the set of values you have defined in your [Parameters-File](parameters.dat) file.
 
