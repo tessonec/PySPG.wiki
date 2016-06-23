@@ -17,7 +17,7 @@ After your script has been "installed" for PySPG, you have to define you paramet
 
 1. Go to any directory (e.g. `~/run`). In here, create your specification for the simulation study, by creating file [`simulation.spg`](simulation.spg). Refer to the wiki page for explanation.
 
-2. From within the same directory, run `spg-db.py init parameter.dat`. This will create a sqlite database file `simulation.spgql` within the same directory (in this case `~/run`), containing the layout of the tables and the specification of all parameter combinations you want to probe.
+2. From within the same directory, run `spg-db.py init -repeat 10 simulation.spg`. This will create a sqlite database file `simulation.spgql` within the same directory (in this case `~/run`), containing the layout of the tables and the specification of all parameter combinations you want to probe.
 
 3. Run `spg-run.py simulation.spgql`. This will run your parameter study and fill the tables of `simulation.spgql` with the results. 
 
