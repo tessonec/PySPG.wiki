@@ -1,14 +1,14 @@
-# Parameters.dat header
+# simulation.spg header
 
 Each parameters.dat has to have a leading line containing the name of the executable file you intend to run:
 
 `@execute <NAME_OF_THE EXECUTABLE>`
 
-Remember that a `parameters.dat` file must be self-contained. So, first the executable name allows PySPG to determine whether the parameters/iterators passed later belong (or not) to the lexicon understood by the executable. 
+Remember that a `simulation.spg` file must be self-contained. So, first the executable name allows PySPG to determine whether the parameters/iterators passed later belong (or not) to the lexicon understood by the executable. 
 
 
 # Iterator types
-In a **parameters.dat** file, each following line corresponds to one [iterator](Iterator). In principle, iterators can be of three different types:
+In a **simulation.spg** file, each following line corresponds to one [iterator](Iterator). In principle, iterators can be of three different types:
 
 
 ## Constant Iterator
