@@ -9,6 +9,9 @@
 
 ### cd
 ### load
+### export_output_csv
+### export_input_csv
+### import_output_csv
 ### save_table
 ### setup_output_column
 ### setup_vars_separated
