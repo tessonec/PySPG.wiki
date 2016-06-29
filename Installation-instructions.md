@@ -23,14 +23,8 @@ Depending on your desired involvement in the project you can either clone PySPG 
 
 5. run `make && make install` from within the root directory of your local git repo (in general `PySPG`).
 
-6. For the sake of simplicity you should create a `default` queue in the central database. To do so, execute in the command line
+6. In `PySPG/examples/` you can find some example programs. Navigate to a particular example's directory and run:
 
-`spg-queue.py add default`
-
-7. In `PySPG/examples/` you can find some example programs. Navigate to a particular example's directory and run:
-
-`make && make install`
-
-An executable file is now created, which is to be run by `spg-run.py`
+`spg-run-standalone.py random-walk.py` (for example)
 
 
