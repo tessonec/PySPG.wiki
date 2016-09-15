@@ -11,7 +11,7 @@ For example if D=0.5, and k=2 the file will be
 k    2 `
 
 
-PySPG provides examples (and libraries) for python and C++ to read this kind of files and use them in the program
+**PySPG provides examples (and libraries) for python and C++ to read this kind of files and use them in the program**
 
 PySPG is a bunch of Python classes aimed to those of you that must run programs in which some parameters change.
 
