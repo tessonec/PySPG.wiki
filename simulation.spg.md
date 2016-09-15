@@ -34,6 +34,15 @@ Similar things apply for - and /. Note that, in general, if **@** is the operato
 
 `iterator_value = iterator_value  **@** step`
 
+
+
+## Input Files Iterator
+A line with a leading lower-than symbol, **<**, a variable name, and a regexp (as supported by fnmatch) will iterate over the files that match the expression. For example
+
+`<edges_filename *.edges`
+
+will iterate over all the files with extension .edges in the current directory
+
 # Variable substitution
 
 When an iterator is a constant one, there are some replacements that are possible. **[VAR_NAME]** (square brackets around a recognised variable) will be replaced by the current variable value, whereas  **{VAR_NAME}** (curly brackets surrounding a recognised variable name) will be replaced by the variable name and its value. For example, the two lines
