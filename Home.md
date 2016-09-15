@@ -9,7 +9,7 @@
 
 * [Installation instructions](wiki/Installation-instructions)
 
-* [Tutorial: how to run a python script](wiki/Tutorial-Python-Script)
+* [Tutorial: A crash course from the basics to multi-threaded running](wiki/Tutorial-A-Crash-Course)
 
 * [Parameters file](wiki/Parameters-File)
 * [Input file](wiki/Input-File)
