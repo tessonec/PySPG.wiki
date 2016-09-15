@@ -1,0 +1,1 @@
+This file (with the same format as executable.stdout) contains additional information about the input variables (useful for plotting) 
