@@ -332,16 +332,16 @@ Now, I can see the current configuration and setup how many threads I want to ru
 This means that four parameter sets will run at the same time.
 
 
-Now… run screen
+Now... run screen
 
 from screen execute the following command
 
      [tessonec@lacar-vm:nakamoto-abm] spg-run-threaded.py
      -D- [   1]- ----- /mnt/hgfs/tessonec/Development/nakamoto-abm/simul_setting.spgql / 1
      -D- [   2]- ----- /mnt/hgfs/tessonec/Development/nakamoto-abm/simul_setting.spgql / 2
--D- [   3]- ----- /mnt/hgfs/tessonec/Development/nakamoto-abm/simul_setting.spgql / 3
--D- [   4]- ----- /mnt/hgfs/tessonec/Development/nakamoto-abm/simul_setting.spgql / 4
-[spg-run-threaded.py - STATUS ] [n_jobs=4] run=4 ::: new=0
+     -D- [   3]- ----- /mnt/hgfs/tessonec/Development/nakamoto-abm/simul_setting.spgql / 3
+     -D- [   4]- ----- /mnt/hgfs/tessonec/Development/nakamoto-abm/simul_setting.spgql / 4
+     [spg-run-threaded.py - STATUS ] [n_jobs=4] run=4 ::: new=0
 
 
 This says that is it running. Detach the screen session. 
@@ -364,21 +364,21 @@ Total execution time, mean/min and max running times.
 
 
 
-Job management
+### Job management
 
 There is a very important aspect of the workflow with spg…. you can initialise new simulation files (for example a new simul_test2.spg) whenever you like, even if spg-run-threaded.py is running. 
 
 So if you do
 
-[tessonec@lacar-vm:nakamoto-abm] spg-db.py init --repeat=10  simul_test2.spg 
- **-- init       - 2: '/mnt/hgfs/tessonec/Development/nakamoto-abm/simul_test2.spgql’   
+     [tessonec@lacar-vm:nakamoto-abm] spg-db.py init --repeat=10  simul_test2.spg 
+      **-- init       - 2: '/mnt/hgfs/tessonec/Development/nakamoto-abm/simul_test2.spgql’   
 
 And listing the registered databases
 
-[tessonec@lacar-vm:nakamoto-abm] spg-db.py ls
- --- registered dbs
-    1: simul_setting.spgql (1.00000)
-    2: simul_test2.spgql (1.00000)
+     [tessonec@lacar-vm:nakamoto-abm] spg-db.py ls
+      --- registered dbs
+         1: simul_setting.spgql (1.00000)
+         2: simul_test2.spgql (1.00000)
 
 spg-run-threaded.py will detect the new simulation and will start running it straight away. You can also do
 
