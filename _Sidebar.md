@@ -1,3 +1,3 @@
 * [[Home|home]]
-* [[Installation|home]]
-* [[Tutorial|home]]
+* [[Installation|Installation-instructions]]
+* [[Tutorial|Tutorial:-A-crash-course]]
