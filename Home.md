@@ -9,7 +9,7 @@
 
 * [Installation instructions](wiki/Installation-instructions)
 
-* [Tutorial: A crash course from the basics to multi-threaded running](wiki/Tutorial-A-Crash-Course)
+* [Tutorial: A crash course from the basics to multi-threaded running](wiki/Tutorial:-A-crash-course)
 
 * [Parameters file](wiki/Parameters-File)
 * [Input file](wiki/Input-File)
