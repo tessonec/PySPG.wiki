@@ -11,10 +11,11 @@
 
 * [Tutorial: A crash course from the basics to multi-threaded running](wiki/Tutorial:-A-crash-course)
 
-* [Parameters file](wiki/Parameters-File)
-* [Input file](wiki/Input-File)
+* [Input file](wiki/executable:input-file)
 
-* [Scripts available](wiki/Scripts)
+* [Preparing a simulation](wiki/simulation.spg)
+
+* [Commands provided](wiki/Commands)
 
 ## Status
 * **How complete is it**? While there is some advanced functionality that is projected to be implemented in the future, the library itself is feature-complete and production-ready. 
