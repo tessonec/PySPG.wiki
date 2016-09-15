@@ -154,18 +154,17 @@ Removing previous simulation runs:
 
 ### Triaging errors
 
+> As for spg, I got trouble. I run the command as you written. Only for the second command, I delete the bar, otherwise it report error. Here is how it looks.
 
-As for spg, I got trouble. I run the command as you written. Only for the second command, I delete the bar, otherwise it report error. Here is how it looks.
------------------------------------
-> shaowen@satoshi:~/data$ spg-db.py init simul_setting.spg
->  **-- init       - 2: '/home/shaowen/data/simul_setting.spgql'
+     shaowen@satoshi:~/data$ spg-db.py init simul_setting.spg
+     **-- init       - 2: '/home/shaowen/data/simul_setting.spgql'
 
-> shaowen@satoshi:~/data$ spg-run-standalone.py simul_setting.spg
-> [spg-run-standalone.py -   MSG ] running simulation
+     shaowen@satoshi:~/data$ spg-run-standalone.py simul_setting.spg
+     [spg-run-standalone.py -   MSG ] running simulation
 
-> shaowen@satoshi:~/data$ spg-table.py save_table simul_setting.spg
->   +- table:  'simul_setting_results.csv'
----------------------------------------
+     shaowen@satoshi:~/data$ spg-table.py save_table simul_setting.spg
+     +- table:  'simul_setting_results.csv'
+
 
 The problem is csv file turns out to be empty. In fact, in the second step(running simulation), it takes less than 1 second, which means the code is not really running. Attached is the spg files I'm using(I tried + and * as well).
 
