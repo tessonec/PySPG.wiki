@@ -166,7 +166,7 @@ Removing previous simulation runs:
      +- table:  'simul_setting_results.csv'
 
 
-The problem is csv file turns out to be empty. In fact, in the second step(running simulation), it takes less than 1 second, which means the code is not really running. Attached is the spg files I'm using(I tried + and * as well).
+> The problem is csv file turns out to be empty. In fact, in the second step(running simulation), it takes less than 1 second, which means the code is not really running. Attached is the spg files I'm using(I tried + and * as well).
 
 
 There were a couple of really minor issues. 
