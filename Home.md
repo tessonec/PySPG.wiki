@@ -13,7 +13,7 @@
 
 * [Input file](wiki/executable:input-file)
 
-* [Preparing a simulation](wiki/simulation.spg)
+* [Simulation configuration](wiki/simulation.spg)
 
 * [Commands provided](wiki/Commands)
 
