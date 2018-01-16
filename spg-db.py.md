@@ -45,8 +45,11 @@ loads one of the registered databases from the master database and sets it as th
 ### pause / stop / start
 sets the database status as paused/stopped/started in the master database
 
-### remove
+### deregister
 removes the currently loaded database from the list of registered ones (NOT from the hard drive)
+
+### clean
+resets all the results from the given database
 
 ### set
     set  VAR1=VALUE1[:VAR2=VALUE2]
