@@ -9,6 +9,13 @@
 
 ### save_table
 
+         FLAGS::: --noheader:    does not output column names in the output file
+                   --raw:         raw  values without average
+                   --full:        all simulation ids and variables are output in table (implies raw)
+                   --id:          only the id is output
+                   --sep:         column separator ('blank' for space)
+
+
 ### set_separator
 
 ### set_table
